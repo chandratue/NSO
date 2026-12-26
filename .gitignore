@@ -1,0 +1,4 @@
+data/hysteresis_v_150_1hz.csv
+results/
+__pycache__/
+.DS_Store
